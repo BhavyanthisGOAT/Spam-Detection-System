@@ -1,0 +1,11 @@
+streamlit
+numpy
+Pillow
+langdetect
+deep-translator
+joblib
+scikit-learn==1.9.0
+easyocr
+torch
+torchvision
+transformers>=4.45,<5
